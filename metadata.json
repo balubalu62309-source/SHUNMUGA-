@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Shunmuga Walls",
+  "description": "Shop premium wallpapers and blinds with AI room previews, instant price calculators, and seamless online booking for professional home transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
